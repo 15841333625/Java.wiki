@@ -96,13 +96,15 @@ jsp 从本质上讲就是 servlet
 ```jsp
 <%@ page import="java.util.*, java.io.*"
     pageEncoding="utf-8"
-    //contentType="text/html; charset=utf-8"
+    // contentType="text/html; charset=utf-8"
     // session="true"
     // isErrorPage ="false"   
     errorPage="/error.html"   //重定向
+    buffer="8kb"              //缓冲区，默认值8kb
  %>
 ```
 2. include  
 ```jsp
+// 发生在jsp文件转化为java文件的过程中
 <%@ include file="a.jsp" %>
 ```
