@@ -47,7 +47,7 @@ jsp放到web-inf文件夹中，在xml中部署
 ```
 ## jsp action
 1. <jsp:forward page="/a.jsp" />  转发  
-2. <jsp:include page="/b.jsp" />  动态包含，运行时发生，可以包含动态内容一个程序的输出
+2. <jsp:include page="/b.jsp" />  动态包含，运行时发生，可以包含动态内容一个程序的输出  
    <%@ include file="b.jsp" %>    静态包含，转化为java文件时发生，快  
 3. <jsp:useBean id="a" class="A" scope="page|request|session|application" />
 4. <jsp:setProperty name="a" property="name" value="zs" />  
